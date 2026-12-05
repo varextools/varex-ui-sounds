@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "format": "PCM WAV, mono, 48000 Hz, 16-bit",
+  "license": "CC0-1.0",
+  "clips": [
+    {
+      "pack": "Zen",
+      "cue": "Click",
+      "path": "Click/Zen.wav",
+      "bytes": 14944,
+      "sha256": "ad2a3d276ec2abe8b7d2046db835d81f8f094aa3bbf8cf7274f49d02d2c149fb"
+    },
+    {
+      "pack": "Minimal",
+      "cue": "Click",
+      "path": "Click/Minimal.wav",
+      "bytes": 14330,
+      "sha256": "3ce1c7e2beb4458db7319db598262975c137a6e6e2dd4d2df15d0f041d7c2113"
+    },
+    {
+      "pack": "Organic",
+      "cue": "Click",
+      "path": "Click/Organic.wav",
+      "bytes": 28000,
+      "sha256": "4077f5969eebffe94d3388bdb61563bba4ce3d65947366fb334dba874703b491"
+    },
+    {
+      "pack": "Zen",
+      "cue": "On",
+      "path": "On/Zen.wav",
+      "bytes": 24392,
+      "sha256": "f0ceb0a1ce61a5e6251a4865bb49aa810f335b70d7d3ff18f212158c7c45349c"
+    },
+    {
+      "pack": "Minimal",
+      "cue": "On",
+      "path": "On/Minimal.wav",
+      "bytes": 23316,
+      "sha256": "85a0803b1c32d33ad9dd48cb4494e7c32b40366fb5746cf9fb2443784a7a48b0"
+    },
+    {
+      "pack": "Organic",
+      "cue": "On",
+      "path": "On/Organic.wav",
+      "bytes": 40902,
+      "sha256": "6be8593b5246f44004f6ecd8f20e47dda0a22f3d15781de7195d63990cb5551d"
+    },
+    {
+      "pack": "Zen",
+      "cue": "Off",
+      "path": "Off/Zen.wav",
+      "bytes": 25176,
+      "sha256": "11a2b4ffd6ca889431e09d90cec137c6f83154d9d782de2f4981981948084a90"
+    },
+    {
+      "pack": "Minimal",
+      "cue": "Off",
+      "path": "Off/Minimal.wav",
+      "bytes": 24064,
+      "sha256": "1cb78b4171a60fe4490bd490b362d6302c7c2d728ab27d361c6d12ef26c998b9"
+    },
+    {
+      "pack": "Organic",
+      "cue": "Off",
+      "path": "Off/Organic.wav",
+      "bytes": 41978,
+      "sha256": "3f85550fd36222bfbee5628527d1ff565e1587e92515724048b4f34f1c2871b6"
+    }
+  ]
+}
